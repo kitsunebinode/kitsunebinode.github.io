@@ -1,4 +1,4 @@
-# 11月20日→21.3M/S|2026年最新免费节点Kitsunebi Node订阅链接地址  更新时间 2026-11-20 09:25:10
+# 11月29日→22.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址  更新时间 2026-11-29 09:56:38
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://kitsunebinode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://kitsunebinode.github.io/uploads/2026/11/0-20261120.yaml
-- https://kitsunebinode.github.io/uploads/2026/11/1-20261120.yaml
-- https://kitsunebinode.github.io/uploads/2026/11/2-20261120.yaml
-- https://kitsunebinode.github.io/uploads/2026/11/3-20261120.yaml
-- https://kitsunebinode.github.io/uploads/2026/11/4-20261120.yaml
+- https://kitsunebinode.github.io/uploads/2026/11/0-20261129.yaml
+- https://kitsunebinode.github.io/uploads/2026/11/1-20261129.yaml
+- https://kitsunebinode.github.io/uploads/2026/11/2-20261129.yaml
+- https://kitsunebinode.github.io/uploads/2026/11/3-20261129.yaml
+- https://kitsunebinode.github.io/uploads/2026/11/4-20261129.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://kitsunebinode.github.io/uploads/2026/11/0-20261120.txt
-- https://kitsunebinode.github.io/uploads/2026/11/1-20261120.txt
-- https://kitsunebinode.github.io/uploads/2026/11/2-20261120.txt
-- https://kitsunebinode.github.io/uploads/2026/11/3-20261120.txt
-- https://kitsunebinode.github.io/uploads/2026/11/4-20261120.txt
+- https://kitsunebinode.github.io/uploads/2026/11/0-20261129.txt
+- https://kitsunebinode.github.io/uploads/2026/11/1-20261129.txt
+- https://kitsunebinode.github.io/uploads/2026/11/2-20261129.txt
+- https://kitsunebinode.github.io/uploads/2026/11/3-20261129.txt
+- https://kitsunebinode.github.io/uploads/2026/11/4-20261129.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://kitsunebinode.github.io/uploads/2026/11/20261120.json
+- https://kitsunebinode.github.io/uploads/2026/11/20261129.json
 
 ## 更多Clash节点订阅 ：
 
