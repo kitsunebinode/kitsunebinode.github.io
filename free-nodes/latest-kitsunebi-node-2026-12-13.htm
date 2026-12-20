@@ -290,42 +290,13 @@ A：推荐使用 <code data-start="2729" data-end="2751">Autoruns for Windows</c
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-12-12-free-kitsunebi-node.htm">12月12日→22M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a></p>
+        <p>下一个：<a href="/free-nodes/2026-12-14-free-kitsunebi-node.htm">12月14日→19.9M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a></p>
     </div>
 <h4>FAQ</h4>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>QuantumultX 与 Shadowrocket 相比的最大区别是什么？</h5></div>
-    <div class="panel-body">
-        QuantumultX 在规则系统和自动化脚本上更灵活，支持丰富的 rewrite 与 filter 功能，而 Shadowrocket 则更轻便易用，适合普通用户快速切换节点。二者可根据使用习惯与功能需求选择。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS 的 Reality 模式需要额外配置吗？</h5></div>
-    <div class="panel-body">
-        Reality 模式需要配置伪装域名、公钥和服务器指纹等参数。正确配置后，可有效隐藏流量特征，提高在高封锁环境下的可用性和安全性。<hr />    </div>
-</div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 多路复用如何优化短连接性能？</h5></div>
     <div class="panel-body">
         多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适用于游戏、即时通讯等高频短连接场景，提高吞吐量和连接稳定性，优化整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Netch 如何在 Windows 上加速游戏？</h5></div>
-    <div class="panel-body">
-        Netch 使用 TUN/TAP 模式将特定进程流量通过代理转发，常用于游戏加速。用户只需将游戏进程添加到列表，选择合适的代理节点，即可降低延迟并绕过地理限制。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的本地 PAC 模式与全局模式有什么区别？</h5></div>
-    <div class="panel-body">
-        PAC 模式通过规则文件自动判定哪些域名走代理，能兼顾速度与便利；全局模式则所有流量都通过代理，适合调试或访问被完全屏蔽的网络。两者可在界面一键切换，根据需求灵活选择。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 可以用于 Android 吗？</h5></div>
-    <div class="panel-body">
-        Matsuri 主要针对桌面平台开发，目前并未推出 Android 版本。但可使用其配置文件在兼容的客户端（如 Nekobox 或 Clash Android）中加载以获得类似体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的订阅更新机制如何运作？</h5></div>
-    <div class="panel-body">
-        Nekoray 可以通过远程订阅 URL 自动下载最新节点和规则文件。用户可以设置更新频率，程序会定时检测并替换旧节点，保持配置最新状态。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VLESS + XTLS 模式适合移动网络吗？</h5></div>
@@ -333,14 +304,44 @@ A：推荐使用 <code data-start="2729" data-end="2751">Autoruns for Windows</c
         XTLS 模式降低加密开销，减少握手次数，适合高延迟或不稳定移动网络。结合策略组和多出口节点，可提升访问速度和连接稳定性，确保用户体验流畅。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 的订阅更新机制如何运作？</h5></div>
+    <div class="panel-body">
+        Nekoray 可以通过远程订阅 URL 自动下载最新节点和规则文件。用户可以设置更新频率，程序会定时检测并替换旧节点，保持配置最新状态。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Netch 如何在 Windows 上加速游戏？</h5></div>
+    <div class="panel-body">
+        Netch 使用 TUN/TAP 模式将特定进程流量通过代理转发，常用于游戏加速。用户只需将游戏进程添加到列表，选择合适的代理节点，即可降低延迟并绕过地理限制。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS 的 Reality 模式需要额外配置吗？</h5></div>
+    <div class="panel-body">
+        Reality 模式需要配置伪装域名、公钥和服务器指纹等参数。正确配置后，可有效隐藏流量特征，提高在高封锁环境下的可用性和安全性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Mihomo 的日志功能如何调试连接问题？</h5></div>
+    <div class="panel-body">
+        Mihomo 日志可显示节点连接、请求延迟和错误信息。通过分析日志，可以判断节点是否不可达、TLS 握手失败或规则匹配异常，从而快速定位问题并解决。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>QuantumultX 如何通过策略组优化多应用分流？</h5></div>
     <div class="panel-body">
         QuantumultX 可以根据应用类型、端口和协议设置策略组，自动选择最优节点处理不同流量。这样可保证网页浏览、视频播放和游戏访问顺畅，提高整体网络效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Mihomo 的日志功能如何调试连接问题？</h5></div>
+    <div class="panel-heading"><h5>Matsuri 可以用于 Android 吗？</h5></div>
     <div class="panel-body">
-        Mihomo 日志可显示节点连接、请求延迟和错误信息。通过分析日志，可以判断节点是否不可达、TLS 握手失败或规则匹配异常，从而快速定位问题并解决。    </div>
+        Matsuri 主要针对桌面平台开发，目前并未推出 Android 版本。但可使用其配置文件在兼容的客户端（如 Nekobox 或 Clash Android）中加载以获得类似体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 的本地 PAC 模式与全局模式有什么区别？</h5></div>
+    <div class="panel-body">
+        PAC 模式通过规则文件自动判定哪些域名走代理，能兼顾速度与便利；全局模式则所有流量都通过代理，适合调试或访问被完全屏蔽的网络。两者可在界面一键切换，根据需求灵活选择。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>QuantumultX 与 Shadowrocket 相比的最大区别是什么？</h5></div>
+    <div class="panel-body">
+        QuantumultX 在规则系统和自动化脚本上更灵活，支持丰富的 rewrite 与 filter 功能，而 Shadowrocket 则更轻便易用，适合普通用户快速切换节点。二者可根据使用习惯与功能需求选择。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -388,16 +389,16 @@ A：推荐使用 <code data-start="2729" data-end="2751">Autoruns for Windows</c
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-12-6-kitsunebi-github.htm" title="12月6日→21.9M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月6日→21.9M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-subscribe-node.htm" title="11月16日→19.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月16日→19.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/latest-kitsunebi-node-2026-11-15.htm" title="11月15日→21.6M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月15日→21.6M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/latest-kitsunebi-node-2026-11-17.htm" title="11月17日→21.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月17日→21.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-4-kitsunebi-node.htm" title="12月4日→18.6M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月4日→18.6M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-4-kitsunebi-github.htm" title="11月4日→19.8M/S|2025年最新免费节点Kitsunebi Node订阅链接地址">11月4日→19.8M/S|2025年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-12-10-free-kitsunebi-node.htm" title="12月10日→18.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月10日→18.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-kitsunebi-node.htm" title="11月22日→20.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月22日→20.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/kitsunebi-node-share-2026-11-25.htm" title="11月25日→18.3M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月25日→18.3M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-free-node-subscribe.htm" title="11月28日→23M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月28日→23M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-kitsunebi-node-2026-11-17.htm" title="11月17日→21.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月17日→21.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-19.htm" title="11月19日→22.5M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月19日→22.5M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-kitsunebi-node-2026-12-13.htm" title="12月13日→18.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月13日→18.2M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-19.htm" title="12月19日→18M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月19日→18M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-12-7.htm" title="12月7日→22.5M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月7日→22.5M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-subscribe-node.htm" title="11月16日→19.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月16日→19.7M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-kitsunebi-node-2026-12-1.htm" title="12月1日→18.8M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月1日→18.8M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-12-kitsunebi-github.htm" title="11月12日→22.1M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">11月12日→22.1M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-free-kitsunebi-node.htm" title="12月8日→21.3M/S|2026年最新免费节点Kitsunebi Node订阅链接地址">12月8日→21.3M/S|2026年最新免费节点Kitsunebi Node订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -409,7 +410,7 @@ A：推荐使用 <code data-start="2729" data-end="2751">Autoruns for Windows</c
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
